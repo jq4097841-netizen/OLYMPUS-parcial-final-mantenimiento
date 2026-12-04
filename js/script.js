@@ -84,9 +84,48 @@ contactForm.addEventListener("submit", (event) => {
     return;
   }
 
-  formFeedback.textContent = "¡Validación correcta! Tus datos están completos. Este formulario aún no envía información; configura un servicio de recepción para habilitarlo.";
-  contactForm.reset();
+  const whatsappNumber = "573245561213"; // Número de la tienda con indicativo, sin + ni espacios.
+  if (!/^\d{8,15}$/.test(whatsappNumber)) {
+    formFeedback.textContent = "El número de WhatsApp de la tienda aún no está configurado.";
+    return;
+  }
+  const text = `Hola OLYMPUS, soy ${name}.\nCorreo: ${email}\nConsulta: ${message}`;
+  formFeedback.textContent = "Confirma el envío en WhatsApp.";
+  window.location.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
 });
 
 // 5. Mostrar el año vigente automáticamente.
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Visor accesible para fotografías de cualquier categoría.
+const viewer = document.getElementById('photoViewer');
+const largePhoto = document.getElementById('largePhoto');
+let photos = [], photoIndex = 0, opener;
+function showPhoto(index) {
+  photoIndex = (index + photos.length) % photos.length;
+  const photo = photos[photoIndex];
+  const url = getComputedStyle(photo).backgroundImage.match(/^url\(["']?(.*?)["']?\)$/);
+  if (!url) return;
+  largePhoto.src = url[1];
+  largePhoto.alt = photo.dataset.caption || photo.getAttribute('aria-label') || 'Camiseta';
+  document.getElementById('photoCaption').textContent = largePhoto.alt;
+  document.getElementById('prevPhoto').hidden = photos.length < 2;
+  document.getElementById('nextPhoto').hidden = photos.length < 2;
+}
+document.getElementById('productGrid').addEventListener('click', event => {
+  const photo = event.target.closest('.zoom-photo');
+  if (!photo) return;
+  opener = photo;
+  photos = [...photo.closest('.product-card').querySelectorAll('.zoom-photo')];
+  showPhoto(photos.indexOf(photo));
+  viewer.showModal();
+});
+document.getElementById('closePhoto').addEventListener('click', () => viewer.close());
+document.getElementById('prevPhoto').addEventListener('click', () => showPhoto(photoIndex - 1));
+document.getElementById('nextPhoto').addEventListener('click', () => showPhoto(photoIndex + 1));
+viewer.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft') showPhoto(photoIndex - 1);
+  if (event.key === 'ArrowRight') showPhoto(photoIndex + 1);
+});
+viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
+viewer.addEventListener('close', () => opener?.focus());

@@ -199,3 +199,14 @@ section[id] { scroll-margin-top: 90px; }
 .psg-photo-1 { background-image: url('../assets/img/psg-photo-1.webp'); }
 .psg-photo-2 { background-image: url('../assets/img/psg-photo-2.webp'); }
 .psg-photo-3 { background-image: url('../assets/img/psg-photo-3.webp'); }
+
+.zoom-photo { border: 0; width: 100%; cursor: zoom-in; padding: 0; }
+.zoom-photo:focus-visible { outline: 3px solid #a47b32; outline-offset: 2px; }
+#photoViewer { position: fixed; inset: 0; margin: auto; width: min(94vw, 950px); max-height: 95vh; border: 0; padding: 42px 48px 16px; background: #171717; color: white; text-align: center; }
+#photoViewer::backdrop { background: rgba(0,0,0,.85); }
+#largePhoto { display: block; width: 100%; height: min(70vh, 720px); object-fit: contain; }
+#photoViewer button { position: absolute; border: 0; background: #333; color: white; font-size: 30px; width: 40px; height: 40px; cursor: pointer; }
+#closePhoto { top: 0; right: 0; }
+#prevPhoto { left: 4px; top: 45%; }
+#nextPhoto { right: 4px; top: 45%; }
+#photoCaption { margin: 10px 0 0; }

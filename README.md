@@ -68,3 +68,6 @@ Google Fonts: Barlow Condensed y DM Sans, para identidad visual y legibilidad; e
 
 ### Actualización del catálogo
 Galerías de FC Barcelona, Real Madrid, Liverpool FC y Paris Saint-Germain. Fotografías aportadas por el usuario; fuentes originales y permisos pendientes de documentar. Los precios de los tres nuevos clubes están pendientes de confirmación.
+
+## Visor y contacto
+Las fotos con clase `zoom-photo` se amplían en un diálogo. El contacto está configurado con el número internacional de la tienda en `whatsappNumber` de `js/script.js`. El usuario confirma el envío en WhatsApp. Selecciones y retro aún no tienen fotos.
