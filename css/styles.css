@@ -210,3 +210,13 @@ section[id] { scroll-margin-top: 90px; }
 #prevPhoto { left: 4px; top: 45%; }
 #nextPhoto { right: 4px; top: 45%; }
 #photoCaption { margin: 10px 0 0; }
+
+/* Catálogo ampliado y solicitudes */
+[hidden] { display: none !important; }
+.brand-name, .hero h1 { font-family: var(--display); font-weight: 900; }
+.hero-copy { font-size: clamp(16px, 2vw, 21px); color: #e8e3d8; }
+.story-slogan { color: var(--green) !important; font-weight: 700; }
+.order-button { display:block; width:100%; padding:13px 10px; margin-top:8px; background:#d8b56d; color:#080808; border:1px solid #d8b56d; font-weight:700; cursor:pointer; transition:background .2s,color .2s; }
+.order-button:hover,.order-button:focus-visible { background:#080808; color:#d8b56d; }
+.pending-photo { background:#e6e2d9; color:#504b40; text-align:center; padding:12px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:8px; }
+.barcelona-thumbnails .pending-photo { aspect-ratio:4/3; font-size:11px; }

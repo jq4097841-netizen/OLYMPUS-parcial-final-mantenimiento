@@ -129,3 +129,14 @@ viewer.addEventListener('keydown', event => {
 });
 viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
 viewer.addEventListener('close', () => opener?.focus());
+
+// Solicitud individual: prepara el mensaje sin afirmar que se ha enviado.
+document.getElementById('productGrid').addEventListener('click', event => {
+  const button = event.target.closest('.order-button');
+  if (!button) return;
+  const card = button.closest('.product-card');
+  const name = card.querySelector('h3').textContent.trim();
+  const price = card.querySelector('.product-info strong').textContent.trim();
+  const message = `Hola, OLYMPUS. Estoy interesado en la camiseta ${name} de ${price}. Quisiera conocer las tallas disponibles.`;
+  window.location.href = `https://wa.me/573245561213?text=${encodeURIComponent(message)}`;
+});
