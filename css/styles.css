@@ -171,7 +171,7 @@ button,input,textarea { font: inherit; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid #9b7737; outline-offset: 4px; }
 section[id] { scroll-margin-top: 90px; }
-.hero-placeholder.hero-image { background: #000 url('../images/olympus-logo.webp') center / contain no-repeat; }
+.hero-placeholder.hero-image { background: #000; }
 .hero h1 { font-size: clamp(48px, 14vw, 68px); }
 .section h2, .manifesto h2, .contact-section h2 { overflow-wrap: anywhere; }
 .product-image img { width: 100%; height: 100%; object-fit: contain; }
@@ -184,22 +184,9 @@ section[id] { scroll-margin-top: 90px; }
 /* Galería de producto: Fútbol Club Barcelona */
 .barcelona-gallery { display: grid; gap: 6px; }
 .barcelona-photo { background-color: #f0f0f0; background-position: center; background-repeat: no-repeat; background-size: contain; }
-.barcelona-front { background-image: url('../images/clubes-barcelona3.webp'); background-color: #d8ddeb; }
+.barcelona-front { background-color: #d8ddeb; }
 .barcelona-thumbnails { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
 .barcelona-thumbnails .barcelona-photo { aspect-ratio: 4 / 3; }
-.barcelona-back-transparent { background-image: url('../images/barcelona-yamal.webp'); }
-.barcelona-back { background-image: url('../images/clubes-barcelona.webp'); }
-
-.real-madrid-photo-1 { background-image: url('../images/real-madrid-photo-1.webp'); }
-.real-madrid-photo-2 { background-image: url('../images/real-madrid-photo-2.webp'); }
-.real-madrid-photo-3 { background-image: url('../images/real-madrid-photo-3.webp'); }
-.liverpool-photo-1 { background-image: url('../images/liverpool-photo-1.webp'); }
-.liverpool-photo-2 { background-image: url('../images/liverpool-photo-2.webp'); }
-.liverpool-photo-3 { background-image: url('../images/liverpool-photo-3.webp'); }
-.psg-photo-1 { background-image: url('../images/psg-photo-1.webp'); }
-.psg-photo-2 { background-image: url('../images/psg-photo-2.webp'); }
-.psg-photo-3 { background-image: url('../images/psg-photo-3.webp'); }
-
 .zoom-photo { border: 0; width: 100%; cursor: zoom-in; padding: 0; }
 .zoom-photo:focus-visible { outline: 3px solid #a47b32; outline-offset: 2px; }
 #photoViewer { position: fixed; inset: 0; margin: auto; width: min(94vw, 950px); max-height: 95vh; border: 0; padding: 42px 48px 16px; background: #171717; color: white; text-align: center; }
@@ -223,60 +210,6 @@ section[id] { scroll-margin-top: 90px; }
 
 
 /* Fotografías del catálogo y separadores */
-.bayern-1 { background-image: url("../images/bayern-1.webp"); }
-.bayern-2 { background-image: url("../images/bayern-2.webp"); }
-.bayern-3 { background-image: url("../images/bayern-3.webp"); }
-.city-1 { background-image: url("../images/city-1.webp"); }
-.city-2 { background-image: url("../images/city-2.webp"); }
-.city-3 { background-image: url("../images/city-3.webp"); }
-.united-1 { background-image: url("../images/united-1.webp"); }
-.united-2 { background-image: url("../images/united-2.webp"); }
-.united-3 { background-image: url("../images/united-3.webp"); }
-.milan-1 { background-image: url("../images/milan-1.webp"); }
-.milan-2 { background-image: url("../images/milan-2.webp"); }
-.milan-3 { background-image: url("../images/milan-3.webp"); }
-.colombia-1 { background-image: url("../images/colombia-1.webp"); }
-.colombia-2 { background-image: url("../images/colombia-2.webp"); }
-.colombia-3 { background-image: url("../images/colombia-3.webp"); }
-.inglaterra-1 { background-image: url("../images/inglaterra-1.webp"); }
-.inglaterra-2 { background-image: url("../images/inglaterra-2.webp"); }
-.inglaterra-3 { background-image: url("../images/inglaterra-3.webp"); }
-.brasil-1 { background-image: url("../images/brasil-1.webp"); }
-.brasil-2 { background-image: url("../images/brasil-2.webp"); }
-.brasil-3 { background-image: url("../images/brasil-3.webp"); }
-.uruguay-1 { background-image: url("../images/uruguay-1.webp"); }
-.uruguay-2 { background-image: url("../images/uruguay-2.webp"); }
-.uruguay-3 { background-image: url("../images/uruguay-3.webp"); }
-.italia-1 { background-image: url("../images/italia-1.webp"); }
-.italia-2 { background-image: url("../images/italia-2.webp"); }
-.italia-3 { background-image: url("../images/italia-3.webp"); }
-.noruega-1 { background-image: url("../images/noruega-1.webp"); }
-.noruega-2 { background-image: url("../images/noruega-2.webp"); }
-.noruega-3 { background-image: url("../images/noruega-3.webp"); }
-.espana-1 { background-image: url("../images/espana-1.webp"); }
-.espana-2 { background-image: url("../images/espana-2.webp"); }
-.espana-3 { background-image: url("../images/espana-3.webp"); }
-.argentina-1 { background-image: url("../images/argentina-1.webp"); }
-.argentina-2 { background-image: url("../images/argentina-2.webp"); }
-.argentina-3 { background-image: url("../images/argentina-3.webp"); }
-.retro-united-2 { background-image: url("../images/retro-united-2.webp"); }
-.retro-united-3 { background-image: url("../images/retro-united-3.webp"); }
-.retro-barcelona-1 { background-image: url("../images/retro-barcelona-1.webp"); }
-.retro-barcelona-2 { background-image: url("../images/retro-barcelona-2.webp"); }
-.retro-barcelona-3 { background-image: url("../images/retro-barcelona-3.webp"); }
-.retro-milan-1 { background-image: url("../images/retro-milan-1.webp"); }
-.retro-milan-2 { background-image: url("../images/retro-milan-2.webp"); }
-.retro-milan-3 { background-image: url("../images/retro-milan-3.webp"); }
-.retro-santos-1 { background-image: url("../images/retro-santos-1.webp"); }
-.retro-santos-2 { background-image: url("../images/retro-santos-2.webp"); }
-.retro-santos-3 { background-image: url("../images/retro-santos-3.webp"); }
-.retro-madrid-1 { background-image: url("../images/retro-madrid-1.webp"); }
-.retro-madrid-2 { background-image: url("../images/retro-madrid-2.webp"); }
-.retro-madrid-3 { background-image: url("../images/retro-madrid-3.webp"); }
-.retro-liverpool-1 { background-image: url("../images/retro-liverpool-1.webp"); }
-.retro-liverpool-2 { background-image: url("../images/retro-liverpool-2.webp"); }
-.retro-liverpool-3 { background-image: url("../images/retro-liverpool-3.webp"); }
-.retro-united-1 { background-image: url("../images/retro-united-1.webp"); }
 .catalog-category { grid-column: 1 / -1; display:flex; align-items:center; justify-content:space-between; gap:12px; background:#080808; color:#fff; padding:16px 22px; border-radius:4px; margin:20px 0 2px; border-bottom:1px solid #333; }
 .catalog-category:first-child { margin-top:0; }
 .catalog-category[hidden] { display:none !important; }
@@ -291,3 +224,7 @@ section[id] { scroll-margin-top: 90px; }
 
 /* Sin adornos externos sobre el logo */
 .hero-visual::before,.hero-visual::after,.hero-image::before,.hero-image::after { content:none !important; display:none !important; }
+
+/* Fotografías semánticas: conservan el encuadre original de la galería. */
+.zoom-photo { position: relative; overflow: hidden; }
+.zoom-photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }

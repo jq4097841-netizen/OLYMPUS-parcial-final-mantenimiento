@@ -10,7 +10,8 @@ const whatsapp = message => window.open('https://wa.me/573245561213?text='+encod
 $$('.order-button').forEach(b=>b.addEventListener('click',()=>{const card=b.closest('.product-card');whatsapp('Hola, OLYMPUS. Me interesa '+card.querySelector('h3').textContent+' ('+card.querySelector('strong').textContent+'). ¿Qué tallas tienen disponibles?');}));
 $('#contactForm').addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;if(!f.reportValidity())return;whatsapp('Hola, OLYMPUS.\nNombre: '+$('#name').value+'\nCorreo: '+$('#email').value+'\nMensaje: '+$('#message').value);});
 const viewer=$('#photoViewer'), photo=$('#largePhoto');let gallery=[], index=0;
-function show(){const b=gallery[index];const bg=getComputedStyle(b).backgroundImage;const match=bg.match(/^url\(["']?(.*?)["']?\)$/);if(!match)return;photo.src=match[1];photo.alt=b.dataset.caption||'';$('#photoCaption').textContent=photo.alt;}
+// El visor reutiliza la imagen semántica de cada botón.
+function show(){const b=gallery[index];const img=b.querySelector('img');if(!img)return;photo.src=img.currentSrc||img.src;photo.alt=img.alt;$('#photoCaption').textContent=photo.alt;}
 $$('.zoom-photo').forEach(b=>b.addEventListener('click',()=>{gallery=[...b.closest('.barcelona-gallery').querySelectorAll('.zoom-photo')];index=gallery.indexOf(b);show();if(!viewer.open)viewer.showModal();}));
 function move(n){if(gallery.length){index=(index+n+gallery.length)%gallery.length;show();}}
 $('#closePhoto').addEventListener('click',()=>viewer.close());$('#prevPhoto').addEventListener('click',()=>move(-1));$('#nextPhoto').addEventListener('click',()=>move(1));viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1);});
