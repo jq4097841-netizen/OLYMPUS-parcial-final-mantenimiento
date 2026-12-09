@@ -11,7 +11,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/script.js" defer></script>
-  <link rel="stylesheet" href="css/fotos-nuevas.css">
 </head>
 <body>
   <div class="announcement">PASIÓN POR EL FÚTBOL · VISTE TUS COLORES</div>
@@ -26,7 +25,6 @@
     <nav class="main-nav" id="mainNav">
       <a href="#inicio">Inicio</a>
       <a href="#catalogo">Camisetas</a>
-      <a href="#nosotros">Nosotros</a>
       <a href="#faq">Preguntas</a>
       <a class="nav-contact" href="#contacto">Contáctanos <span>↗</span></a>
     </nav>
@@ -45,7 +43,6 @@
         <div class="hero-note"><strong>90'</strong><span>DE PASIÓN<br>SIN DESCANSO</span></div>
       </div>
       <div class="hero-visual" >
-        <div class="hero-circle"></div>
         <div class="hero-placeholder hero-image" role="img" aria-label="OLYMPUS, el centro del poder divino"></div>
         <div class="vertical-word">FOOTBALL CULTURE · FOOTBALL CULTURE ·</div>
         <div class="hero-sticker">TU<br>CANCHA.<br><b>TUS REGLAS.</b></div>
@@ -69,6 +66,7 @@
         <button class="filter-btn" aria-pressed="false" data-filter="retro">Retro</button>
       </div>
       <div class="product-grid" id="productGrid">
+        <div class="catalog-category" data-section="clubes"><h3>Clubes</h3><span>08 REFERENCIAS</span></div>
         <article class="product-card" data-category="clubes">
           <div class="barcelona-gallery" aria-label="Fotografías de la camiseta del Barcelona">
             <button type="button" class="product-image barcelona-photo barcelona-front zoom-photo" aria-label="Ampliar: Modelo con la camiseta local del Barcelona, vista frontal" data-caption="Modelo con la camiseta local del Barcelona, vista frontal"></button>
@@ -136,6 +134,7 @@
           <div class="product-info"><div><h3>AC Milan</h3></div><strong>$190.000 COP</strong></div>
           <button type="button" class="order-button">Solicitar por WhatsApp ↗</button>
         </article>
+        <div class="catalog-category" data-section="selecciones"><h3>Selecciones</h3><span>08 REFERENCIAS</span></div>
         <article class="product-card" data-category="selecciones">
           <div class="barcelona-gallery" aria-label="Fotografías de Colombia">
             <button type="button" class="product-image barcelona-photo zoom-photo colombia-1" aria-label="Ampliar: colombia — vista principal" data-caption="colombia — vista principal"></button>
@@ -200,9 +199,10 @@
           <div class="product-info"><div><h3>Argentina</h3></div><strong>$180.000 COP</strong></div>
           <button type="button" class="order-button">Solicitar por WhatsApp ↗</button>
         </article>
+        <div class="catalog-category" data-section="retro"><h3>Retro</h3><span>06 REFERENCIAS</span></div>
         <article class="product-card" data-category="retro">
           <div class="barcelona-gallery" aria-label="Fotografías de Manchester United 2008 · Ronaldo #7">
-            <div class="product-image pending-photo" data-photo="retro-united-1"><span>Manchester United 2008 · Ronaldo #7</span><small>Fotografía frontal pendiente</small></div>
+            <button type="button" class="product-image barcelona-photo zoom-photo retro-united-1" aria-label="Ampliar: Manchester United 2008, vista frontal" data-caption="Manchester United 2008 · Ronaldo #7, vista frontal"></button>
             <div class="barcelona-thumbnails"><button type="button" class="barcelona-photo zoom-photo retro-united-2" aria-label="Ampliar: retro-united — vista alternativa" data-caption="retro-united — vista alternativa"></button><button type="button" class="barcelona-photo zoom-photo retro-united-3" aria-label="Ampliar: retro-united — dorsal" data-caption="retro-united — dorsal"></button></div>
           </div>
           <div class="product-info"><div><h3>Manchester United 2008 · Ronaldo #7</h3></div><strong>$240.000 COP</strong></div>
@@ -249,7 +249,6 @@
           <button type="button" class="order-button">Solicitar por WhatsApp ↗</button>
         </article>
       </div>
-      <p class="catalog-note">* Las fotografías señaladas como pendientes se incorporarán cuando estén disponibles.</p>
     </section>
 
     <section class="manifesto" id="nosotros">
@@ -293,5 +292,6 @@
     <small>© <span id="year"></span> OLYMPUS. Proyecto académico.</small>
   </footer>
 <dialog id="photoViewer" aria-label="Visor de fotografías"><button type="button" id="closePhoto" aria-label="Cerrar">×</button><button type="button" id="prevPhoto" aria-label="Anterior">‹</button><img id="largePhoto" alt=""><button type="button" id="nextPhoto" aria-label="Siguiente">›</button><p id="photoCaption"></p></dialog>
+
 </body>
 </html>
