@@ -30,7 +30,9 @@ Se incluyen 66 fotografías de productos y el logo original en formato WebP, den
 - Repositorio: https://github.com/jq4097841-netizen/OLYMPUS-parcial-final-mantenimiento
 
 ## Documentación técnica
-Informe SDLC en PDF: pendiente de elaboración y entrega. Se añadirá su referencia definitiva al finalizarlo.
+El informe técnico documenta las seis fases del SDLC, los wireframes, las pruebas, el despliegue y el mantenimiento del proyecto.
+
+[Consultar informe técnico en PDF](docs/Informe_OLYMPUS_UFPSO.pdf)
 
 ## Recursos externos y créditos
 - Tipografías: [Google Fonts](https://fonts.google.com/), Barlow Condensed y DM Sans.
